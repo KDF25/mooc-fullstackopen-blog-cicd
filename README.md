@@ -13,15 +13,10 @@ https://github.com/KDF25/mooc-fullstackopen-cicd
 ## Commands
 
 `npm install` and `npm install --prefix client` — install dependencies
-
 `npm run dev` — development (client + backend)
-
 `npm run start-prod` — production server
-
 `npm test` — backend tests (requires `TEST_MONGODB_URI`)
-
 `npm run eslint` — lint client
-
 `npm run build` — production build to `client/dist/`
 
 ## Environment variables
